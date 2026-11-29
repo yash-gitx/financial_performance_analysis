@@ -105,10 +105,6 @@ It allows users to explore performance across different business dimensions and 
 | `financial performance analysis dashboard` | Final Power BI dashboard |
 | `final documentation.pdf` | Complete project documentation |
 
-## Project Documentation
-
-The complete project documentation is available in the **final documentation.pdf** file included in this repository.
-
 ## Author
 
 **Yash Arya**
